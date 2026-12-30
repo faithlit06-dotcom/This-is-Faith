@@ -1,0 +1,6 @@
+{
+  "name": "THIS IS FAITH — CREATOR OS",
+  "description": "Faith Ajocha's personal 2027 creator workspace, academic & productivity planner, German learning studio, and Gemini AI accountability companion.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
